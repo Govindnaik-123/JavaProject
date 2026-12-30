@@ -2,6 +2,10 @@
 
 PulseKV is a small Java 8-compatible, LSM-style key-value store. It keeps recent updates in a sorted memtable, records every mutation in a checksummed write-ahead log (WAL), and flushes immutable SSTables to disk. Reads check the memtable first, then SSTables from newest to oldest. Tombstones preserve deletions across restarts and compaction.
 
+## Architecture
+
+![PulseKV architecture](docs/images/pulsekv-architecture.png)
+
 ## Build and run
 
 ```powershell
